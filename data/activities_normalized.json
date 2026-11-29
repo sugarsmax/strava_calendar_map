@@ -35167,5 +35167,33 @@
     "start_date_local": "2026-11-27T13:57:53Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21170055358",
+    "is_commute": false,
+    "moving_time": 1805.0,
+    "name": "Lunch Elliptical",
+    "raw_activity_type": "Elliptical",
+    "raw_type": "Elliptical",
+    "start_date_local": "2026-11-29T11:04:20Z",
+    "type": "Elliptical",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21170266258",
+    "is_commute": false,
+    "moving_time": 1418.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-29T11:37:23Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

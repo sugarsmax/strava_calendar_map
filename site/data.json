@@ -18864,6 +18864,20 @@
       "subtype": "Workout",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 11,
+      "subtype": "Elliptical",
+      "type": "Elliptical",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 11,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38034,6 +38048,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1287.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21170055358"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1805.0
         }
       },
       "Hike": {
@@ -39337,11 +39360,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3600.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21170266258"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1418.0
         }
       }
     }
   },
-  "generated_at": "2026-11-28T21:57:06.126853+00:00",
+  "generated_at": "2026-11-29T21:58:14.441630+00:00",
   "other_bucket": "OtherSports",
   "repo": "sugarsmax/strava_calendar_map",
   "source": "strava",
