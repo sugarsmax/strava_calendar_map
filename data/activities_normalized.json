@@ -35223,5 +35223,33 @@
     "start_date_local": "2026-11-30T17:44:32Z",
     "type": "Elliptical",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 3918.2,
+    "elevation_gain": 0.0,
+    "id": "21221572404",
+    "is_commute": false,
+    "moving_time": 1200.0,
+    "name": "20:00 row",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-12-03T18:15:00Z",
+    "type": "Rowing",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 4396.1,
+    "elevation_gain": 32.2,
+    "id": "21229913936",
+    "is_commute": false,
+    "moving_time": 3257.0,
+    "name": "Lunch Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-04T11:06:23Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
