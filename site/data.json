@@ -21623,6 +21623,14 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 6,
+      "minute": 45,
+      "subtype": "Elliptical",
+      "type": "Elliptical",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40811,6 +40819,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1630.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21273750312"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1577.0
         }
       },
       "Hike": {
@@ -42172,7 +42189,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T03:53:17.941229+00:00",
+  "generated_at": "2026-12-09T01:03:34.934785+00:00",
   "other_bucket": "OtherSports",
   "repo": "sugarsmax/strava_calendar_map",
   "source": "strava",
