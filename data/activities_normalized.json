@@ -35293,5 +35293,33 @@
     "start_date_local": "2026-12-08T06:45:39Z",
     "type": "Elliptical",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 7803.2,
+    "elevation_gain": 60.8,
+    "id": "21290175815",
+    "is_commute": false,
+    "moving_time": 4298.0,
+    "name": "Vancouver Evening Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-08T17:37:42Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21292631397",
+    "is_commute": false,
+    "moving_time": 7200.0,
+    "name": "Curling",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-09T16:44:00Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
