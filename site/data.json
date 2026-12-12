@@ -21647,6 +21647,14 @@
       "subtype": "Workout",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 11,
+      "minute": 27,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -42001,6 +42009,15 @@
           "distance": 7803.2,
           "elevation_gain": 60.8,
           "moving_time": 4298.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21312142051"
+          ],
+          "count": 1,
+          "distance": 3342.2,
+          "elevation_gain": 13.7,
+          "moving_time": 2486.0
         }
       },
       "WeightTraining": {
@@ -42223,7 +42240,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:22:40.269204+00:00",
+  "generated_at": "2026-12-12T07:18:55.016862+00:00",
   "other_bucket": "OtherSports",
   "repo": "sugarsmax/strava_calendar_map",
   "source": "strava",
