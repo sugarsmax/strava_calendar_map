@@ -35335,5 +35335,33 @@
     "start_date_local": "2026-12-11T11:27:20Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21322043656",
+    "is_commute": false,
+    "moving_time": 1915.0,
+    "name": "Morning Elliptical",
+    "raw_activity_type": "Elliptical",
+    "raw_type": "Elliptical",
+    "start_date_local": "2026-12-12T08:07:36Z",
+    "type": "Elliptical",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21322267341",
+    "is_commute": false,
+    "moving_time": 1057.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-12T08:42:13Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
