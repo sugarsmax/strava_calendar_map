@@ -21671,6 +21671,14 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 17,
+      "minute": 44,
+      "subtype": "Elliptical",
+      "type": "Elliptical",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40877,6 +40885,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1915.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21349168836"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1504.0
         }
       },
       "Hike": {
@@ -42274,7 +42291,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:22:19.017291+00:00",
+  "generated_at": "2026-12-15T11:45:44.172193+00:00",
   "other_bucket": "OtherSports",
   "repo": "sugarsmax/strava_calendar_map",
   "source": "strava",

@@ -35363,5 +35363,19 @@
     "start_date_local": "2026-12-12T08:42:13Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21349168836",
+    "is_commute": false,
+    "moving_time": 1504.0,
+    "name": "Afternoon Elliptical",
+    "raw_activity_type": "Elliptical",
+    "raw_type": "Elliptical",
+    "start_date_local": "2026-12-14T17:44:25Z",
+    "type": "Elliptical",
+    "year": 2026
   }
 ]
