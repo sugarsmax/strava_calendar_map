@@ -35461,5 +35461,19 @@
     "start_date_local": "2026-12-23T09:56:58Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21447896785",
+    "is_commute": false,
+    "moving_time": 5100.0,
+    "name": "Gutter cleaning",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-23T11:23:00Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
