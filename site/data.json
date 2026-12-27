@@ -21743,6 +21743,14 @@
       "subtype": "Elliptical",
       "type": "Elliptical",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 11,
+      "minute": 55,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -42169,6 +42177,15 @@
           "distance": 5619.6,
           "elevation_gain": 41.6,
           "moving_time": 4149.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21477994280"
+          ],
+          "count": 1,
+          "distance": 4967.1,
+          "elevation_gain": 33.5,
+          "moving_time": 4062.0
         }
       },
       "WeightTraining": {
@@ -42427,7 +42444,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:12:22.266961+00:00",
+  "generated_at": "2026-12-27T19:17:32.244339+00:00",
   "other_bucket": "OtherSports",
   "repo": "sugarsmax/strava_calendar_map",
   "source": "strava",
