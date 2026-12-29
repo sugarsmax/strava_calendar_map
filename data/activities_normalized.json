@@ -35497,10 +35497,24 @@
     "id": "21477994280",
     "is_commute": false,
     "moving_time": 4062.0,
-    "name": "Lunch Walk",
+    "name": "Centennial Trail",
     "raw_activity_type": "Walk",
     "raw_type": "Walk",
     "start_date_local": "2026-12-26T11:55:15Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 3633.3,
+    "elevation_gain": 40.8,
+    "id": "21491756810",
+    "is_commute": false,
+    "moving_time": 2099.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-27T15:55:27Z",
     "type": "Walk",
     "year": 2026
   }
