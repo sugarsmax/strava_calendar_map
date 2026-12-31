@@ -1,0 +1,26 @@
+# strava_calendar_map — secret scanning.
+# Put Strava/Garmin credentials in config.local.yaml or Actions secrets (gitignored locally).
+# Run: gitleaks detect --source . --config .gitleaks.toml --verbose
+
+title = "strava_calendar_map gitleaks"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholders and fixtures (add only after redacting real values)"
+regexes = [
+  '''(?i)YOUR_API_KEY_HERE''',
+  '''(?i)your[-_]?api[-_]?key''',
+  '''(?i)REPLACE_ME''',
+  '''(?i)<[A-Z][A-Z0-9_]*>''',
+  '''\$\{[A-Za-z0-9_]+\}''',
+  '''\$\{env:[A-Za-z0-9_]+\}''',
+  '''ghp_xxx''',
+]
+paths = [
+  '''(?i)\.gitleaks\.toml$''',
+  '''(?i)\.gitleaksignore$''',
+  '''(?i)^\.env$''',
+  '''(?i)config\.local\.yaml$''',
+]
