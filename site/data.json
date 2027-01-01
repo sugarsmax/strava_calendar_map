@@ -21791,6 +21791,22 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 14,
+      "minute": 56,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 10,
+      "minute": 13,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -42253,6 +42269,15 @@
           "distance": 3633.3,
           "elevation_gain": 40.8,
           "moving_time": 2099.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21540064950"
+          ],
+          "count": 1,
+          "distance": 4002.5,
+          "elevation_gain": 30.5,
+          "moving_time": 3073.0
         }
       },
       "WeightTraining": {
@@ -42527,9 +42552,22 @@
           "moving_time": 1533.0
         }
       }
+    },
+    "2027": {
+      "Walk": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21548820558"
+          ],
+          "count": 1,
+          "distance": 5850.3,
+          "elevation_gain": 40.3,
+          "moving_time": 4561.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:07:42.055788+00:00",
+  "generated_at": "2027-01-01T20:23:50.277670+00:00",
   "other_bucket": "OtherSports",
   "repo": "sugarsmax/strava_calendar_map",
   "source": "strava",
@@ -42650,6 +42688,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
